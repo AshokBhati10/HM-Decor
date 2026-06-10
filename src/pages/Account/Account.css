@@ -1,0 +1,225 @@
+/* ============================================
+   ACCOUNT PAGE STYLES
+   Greeting + Tabs + Orders Empty State + Profile Form
+   ============================================ */
+
+.account-page {
+  padding: var(--space-16) 0 var(--space-24);
+  background-color: var(--color-background);
+}
+
+.account__container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}
+
+/* Greeting Section */
+.account__header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: var(--space-8);
+}
+
+.account__avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-primary-light) 0%, var(--color-primary) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-primary);
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  box-shadow: var(--shadow-md);
+  border: 2px solid var(--color-surface);
+}
+
+.account__info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.account__greeting {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  color: var(--color-text-primary);
+}
+
+.account__join-date {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+/* Tabs */
+.account__tabs {
+  display: flex;
+  border-bottom: 2px solid var(--color-border);
+  margin-bottom: var(--space-8);
+  gap: var(--space-8);
+}
+
+.account__tab-btn {
+  padding: var(--space-2) 0;
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  position: relative;
+  transition: color var(--transition-fast);
+}
+
+.account__tab-btn::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 2.5px;
+  background-color: var(--color-primary);
+  border-radius: var(--radius-full);
+  transform: scaleX(0);
+  transition: transform var(--transition-base);
+}
+
+.account__tab-btn.active {
+  color: var(--color-primary);
+}
+
+.account__tab-btn.active::after {
+  transform: scaleX(1);
+}
+
+/* Tab Contents */
+.account__content {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Orders List Tab */
+.account__orders-empty {
+  text-align: center;
+  padding: var(--space-12) 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.account__orders-empty-icon {
+  width: 64px;
+  height: 64px;
+  color: var(--color-primary-light);
+}
+
+.account__orders-empty-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  color: var(--color-text-primary);
+}
+
+/* Profile Form Tab */
+.account__form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.account__form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-5);
+}
+
+.account__form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.account__form-field.full {
+  grid-column: span 2;
+}
+
+.account__form-label {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.account__form-input {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  transition: all var(--transition-fast);
+}
+
+.account__form-input:focus {
+  border-color: var(--color-primary);
+  outline: none;
+  background-color: var(--color-surface);
+}
+
+.account__save-btn {
+  width: fit-content;
+  align-self: flex-start;
+  padding: var(--space-3) var(--space-8);
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+  border-radius: var(--radius-full);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: 700;
+  transition: all var(--transition-base);
+  box-shadow: var(--shadow-sm);
+}
+
+.account__save-btn:hover {
+  background-color: var(--color-primary-dark);
+  box-shadow: var(--shadow-md);
+}
+
+/* Success notification message */
+.account__success-banner {
+  background-color: rgba(200, 169, 110, 0.08);
+  border-left: 3px solid var(--color-primary);
+  padding: var(--space-3) var(--space-4);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  margin-bottom: var(--space-4);
+}
+
+/* Responsive elements */
+@media (max-width: 600px) {
+  .account__form-grid {
+    grid-template-columns: 1fr;
+  }
+  .account__form-field.full {
+    grid-column: auto;
+  }
+  .account__header {
+    flex-direction: column;
+    text-align: center;
+  }
+}

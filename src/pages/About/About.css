@@ -1,0 +1,239 @@
+/* ============================================
+   ABOUT PAGE STYLES
+   Story + Values Cards + Contact Details
+   ============================================ */
+
+.about-page {
+  background-color: var(--color-background);
+  padding-bottom: var(--space-20);
+}
+
+/* About Hero banner */
+.about-hero {
+  height: 320px;
+  background: linear-gradient(135deg, var(--color-primary-light) 0%, var(--color-primary) 50%, var(--color-primary-dark) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(255, 255, 255, 0.15) 0%, transparent 70%);
+}
+
+.about-hero__title {
+  font-family: var(--font-heading);
+  font-size: var(--text-3xl);
+  color: var(--color-surface);
+  text-shadow: 0 2px 10px rgba(44, 32, 22, 0.2);
+  z-index: 1;
+}
+
+/* Story Section */
+.about-story {
+  padding: var(--space-20) 0;
+}
+
+.about-story__inner {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: var(--space-16);
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}
+
+.about-story__img-wrap {
+  width: 100%;
+  aspect-ratio: 0.85 / 1;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-xl);
+  border: 4px solid var(--color-surface);
+  background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-primary-light) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  color: var(--color-text-secondary);
+}
+
+.about-story__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.about-story__text {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+}
+
+.about-story__sig {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-style: italic;
+  color: var(--color-primary-dark);
+  margin-top: var(--space-3);
+  font-weight: 500;
+}
+
+/* Value Cards Row */
+.about-values {
+  padding: var(--space-16) 0;
+  background-color: var(--color-surface);
+}
+
+.about-values__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-8);
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}
+
+.about-values__card {
+  background-color: var(--color-accent);
+  padding: var(--space-8);
+  border-radius: var(--radius-md);
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  transition: all var(--transition-base);
+  border: 1px solid var(--color-border);
+}
+
+.about-values__card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.about-values__icon {
+  width: 48px;
+  height: 48px;
+  color: var(--color-primary-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-values__title {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+
+.about-values__desc {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+/* Instagram Follow section */
+.about-instagram {
+  padding: var(--space-16) 0;
+  text-align: center;
+}
+
+.about-instagram__inner {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+.about-instagram__title {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  color: var(--color-text-primary);
+}
+
+/* Contact section */
+.about-contact {
+  padding: var(--space-16) 0;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}
+
+.about-contact__card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+
+.about-contact__title {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-6);
+}
+
+.about-contact__details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+  align-items: center;
+}
+
+.about-contact__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--color-text-secondary);
+}
+
+.about-contact__item svg {
+  width: 20px;
+  height: 20px;
+  color: var(--color-primary);
+}
+
+/* Responsive elements */
+@media (max-width: 900px) {
+  .about-story__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-10);
+  }
+  .about-story__img-wrap {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+  .about-values__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+}
+
+@media (max-width: 600px) {
+  .about-hero {
+    height: 240px;
+  }
+  .about-hero__title {
+    font-size: 2.25rem;
+  }
+}
